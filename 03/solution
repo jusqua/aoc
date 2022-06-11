@@ -1,0 +1,80 @@
+#!/bin/lua
+
+problem = io.input('input'):read('*a')
+
+function part_1()
+  x = 0
+  y = 0
+  houses = {['0,0'] = true}
+  houses_visited = 1
+
+  for move in problem:gmatch('.') do
+    if move == '^' then
+      y = y + 1
+    elseif move == 'v' then
+      y = y - 1
+    elseif move == '>' then
+      x = x + 1
+    elseif move == '<' then
+      x = x - 1
+    end
+
+    current_house = string.format('%d,%d', x, y)
+
+    if not houses[current_house] then
+      houses_visited = houses_visited + 1
+      houses[current_house] = true
+    end
+  end
+
+  return houses_visited
+end
+
+function part_2()
+  x_santa = 0
+  y_santa = 0
+  x_robot = 0
+  y_robot = 0
+
+  houses = {['0,0'] = true}
+  houses_visited = 1
+
+  index = 0
+  for move in problem:gmatch('.') do
+    local is_santa = ((index % 2) == 0 and true) or false
+    local x = (is_santa and x_santa) or x_robot
+    local y = (is_santa and y_santa) or y_robot
+    index = index + 1
+
+    if move == '^' then
+      y = y + 1
+    elseif move == 'v' then
+      y = y - 1
+    elseif move == '>' then
+      x = x + 1
+    elseif move == '<' then
+      x = x - 1
+    end
+
+    if is_santa then
+      x_santa = x
+      y_santa = y
+    else
+      x_robot = x
+      y_robot = y
+    end
+
+    current_house = string.format('%d,%d', x, y)
+
+    if not houses[current_house] then
+      houses_visited = houses_visited + 1
+      houses[current_house] = true
+    end
+  end
+
+  return houses_visited
+end
+
+print('Part 1: ' .. part_1())
+print('Part 2: ' .. part_2())
+
