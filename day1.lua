@@ -1,12 +1,10 @@
-#!/bin/lua
+local problem = io.input('day1.input'):read('*a')
 
-problem = io.input('input'):read('*a')
-
-current_floor = 0
-first_basement_entry = 0
+local current_floor = 0
+local first_basement_entry = 0
 
 for i = 0, #problem do
-  char = problem:sub(i, i)
+  local char = problem:sub(i, i)
 
   if char == '(' then
     current_floor = current_floor + 1
@@ -21,4 +19,3 @@ end
 
 print("Part 1: " .. current_floor)
 print("Part 2: " .. first_basement_entry)
-

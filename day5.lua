@@ -1,6 +1,5 @@
-#!/bin/lua
 local problem = {}
-for line in io.input('input'):lines() do
+for line in io.input('day5.input'):lines() do
   table.insert(problem, line)
 end
 

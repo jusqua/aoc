@@ -1,7 +1,8 @@
-#!/bin/lua
-local md5 = require 'md5'
+-- WARNING: Ridiculously slow with vanilla lua, try luajit or change to system package md5 implementation
 
-local problem = io.input('input'):read('*a'):gsub("%s+", "")
+local md5 = require 'lib.md5'
+
+local problem = io.input('day4.input'):read('*a'):gsub("%s+", "")
 
 function string:startswith(str)
   return self:sub(1, str:len()) == str

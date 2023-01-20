@@ -1,8 +1,6 @@
-#!/bin/lua
+local problem = io.input('day2.input'):read('*a')
 
-problem = io.input('input'):read('*a')
-
-function calculate_wrapping_paper(l, w, h)
+local function calculate_wrapping_paper(l, w, h)
   local x = l * w
   local y = w * h
   local z = l * h
@@ -11,19 +9,19 @@ function calculate_wrapping_paper(l, w, h)
   return 2 * (x + y + z) + slack
 end
 
-function calculate_ribbon(l, w, h)
+local function calculate_ribbon(l, w, h)
   local bow_size = l * w * h
   local smallest = math.min(l, w, h)
 
   local median = (smallest == l and math.min(w, h))
-    or (smallest == w and math.min(l, h))
-    or math.min(l, w)
+      or (smallest == w and math.min(l, h))
+      or math.min(l, w)
 
   return 2 * (smallest + median) + bow_size
 end
 
-wrapping_paper_total = 0
-ribbon_total = 0
+local wrapping_paper_total = 0
+local ribbon_total = 0
 
 for length, width, height in problem:gmatch('(%d+)x(%d+)x(%d+)') do
   length = tonumber(length)
@@ -36,4 +34,3 @@ end
 
 print("Part 1: " .. wrapping_paper_total)
 print("Part 2: " .. ribbon_total)
-

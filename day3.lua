@@ -1,12 +1,10 @@
-#!/bin/lua
+local problem = io.input('day3.input'):read('*a')
 
-problem = io.input('input'):read('*a')
-
-function part_1()
-  x = 0
-  y = 0
-  houses = {['0,0'] = true}
-  houses_visited = 1
+local function part_1()
+  local x = 0
+  local y = 0
+  local houses = { ['0,0'] = true }
+  local houses_visited = 1
 
   for move in problem:gmatch('.') do
     if move == '^' then
@@ -19,7 +17,7 @@ function part_1()
       x = x - 1
     end
 
-    current_house = string.format('%d,%d', x, y)
+    local current_house = string.format('%d,%d', x, y)
 
     if not houses[current_house] then
       houses_visited = houses_visited + 1
@@ -30,16 +28,16 @@ function part_1()
   return houses_visited
 end
 
-function part_2()
-  x_santa = 0
-  y_santa = 0
-  x_robot = 0
-  y_robot = 0
+local function part_2()
+  local x_santa = 0
+  local y_santa = 0
+  local x_robot = 0
+  local y_robot = 0
 
-  houses = {['0,0'] = true}
-  houses_visited = 1
+  local houses = { ['0,0'] = true }
+  local houses_visited = 1
 
-  index = 0
+  local index = 0
   for move in problem:gmatch('.') do
     local is_santa = ((index % 2) == 0 and true) or false
     local x = (is_santa and x_santa) or x_robot
@@ -64,7 +62,7 @@ function part_2()
       y_robot = y
     end
 
-    current_house = string.format('%d,%d', x, y)
+    local current_house = string.format('%d,%d', x, y)
 
     if not houses[current_house] then
       houses_visited = houses_visited + 1
@@ -77,4 +75,3 @@ end
 
 print('Part 1: ' .. part_1())
 print('Part 2: ' .. part_2())
-
