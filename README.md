@@ -14,14 +14,16 @@ lua dayx.lua
 
 ## Enviroment
 ```bash
-$ neofetch
+$ lua -v
+Lua 5.4.4
 
-jusqua@bluebird
----------------
+# luajit -v
+LuaJIT 2.1.0-beta3
+
+$ neofetch
 OS: Arch Linux x86_64
 Host: Bluebird rev6
 Kernel: 6.1.9-arch1-1
-Packages: 811 (pacman)
 Shell: fish 3.6.0
 Resolution: 1366x768
 DE: GNOME 43.2
