@@ -16,24 +16,21 @@ lua dayx.lua
 ```bash
 $ neofetch
 
-             .',;::::;,'.                jusqua@bluebird
-         .';:cccccccccccc:;,.            ---------------
-      .;cccccccccccccccccccccc;.         OS: Fedora Linux 37 (Workstation Edition) x86_64
-    .:cccccccccccccccccccccccccc:.       Host: Bluebird rev6
-  .;ccccccccccccc;.:dddl:.;ccccccc;.     Kernel: 6.0.17-300.fc37.x86_64
- .:ccccccccccccc;OWMKOOXMWd;ccccccc:.    Packages: 1914 (rpm), 23 (flatpak)
-.:ccccccccccccc;KMMc;cc;xMMc:ccccccc:.   Shell: fish 3.5.1
-,cccccccccccccc;MMM.;cc;;WW::cccccccc,   Resolution: 1366x768
-:cccccccccccccc;MMM.;cccccccccccccccc:   DE: GNOME 43.2
-:ccccccc;oxOOOo;MMM0OOk.;cccccccccccc:   Terminal: BlackBox
-cccccc:0MMKxdd:;MMMkddc.;cccccccccccc;   CPU: Intel Celeron N4020 (2) @ 2.800GHz
-ccccc:XM0';cccc;MMM.;cccccccccccccccc'   GPU: Intel GeminiLake [UHD Graphics 600]
-ccccc;MMo;ccccc;MMW.;ccccccccccccccc;    Memory: 2377MiB / 3781MiB
-ccccc;0MNc.ccc.xMMd:ccccccccccccccc;
-cccccc;dNMWXXXWM0::cccccccccccccc:,
-cccccccc;.:odl:.;cccccccccccccc:,.
-:cccccccccccccccccccccccccccc:'.
-.:cccccccccccccccccccccc:;,..
-  '::cccccccccccccc::;,.
-
+jusqua@bluebird
+---------------
+OS: Arch Linux x86_64
+Host: Bluebird rev6
+Kernel: 6.1.9-arch1-1
+Packages: 811 (pacman)
+Shell: fish 3.6.0
+Resolution: 1366x768
+DE: GNOME 43.2
+WM: Mutter
+WM Theme: Adwaita
+Theme: adw-gtk3-dark [GTK2/3]
+Icons: MoreWaita [GTK2/3]
+Terminal: WezTerm
+CPU: Intel Celeron N4020 (2) @ 2.800GHz
+GPU: Intel GeminiLake [UHD Graphics 600]
+Memory: 3786MiB
 ```
